@@ -1,0 +1,2 @@
+# Intelligent-Robotic-Spider-for-Hazardous-Area-Exploration
+This project presents an intelligent robotic spider designed to explore hazardous and hard-to-reach environments safely. The robot can move across uneven surfaces, detect obstacles, and monitor environmental conditions using sensors. It provides real-time data and video transmission, making it useful for disaster management, industrial inspection.
